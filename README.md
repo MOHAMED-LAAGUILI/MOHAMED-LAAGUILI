@@ -11,7 +11,7 @@
 
 </div>
 
-I build **cross-platform web, mobile, and desktop applications** end to end — from database schema to polished UI. I enjoy turning complex problems into simple, creative solutions, and I'm increasingly focused on **AI-powered products and agentic workflows**. Let's build something great together. 💡
+I build **cross-platform applications** end-to-end — from database schema to polished UI. I enjoy turning complex problems into simple, creative solutions, and I'm increasingly focused on **AI-powered products and agentic workflows**. Let's build something great together. 💡
 
 ---
 
