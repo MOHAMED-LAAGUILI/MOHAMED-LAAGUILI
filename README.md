@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="1584" height="396" alt="LinkedIn Banner" src="https://github.com/user-attachments/assets/7267338a-dcb5-41cb-9c26-8807a70d998a" />
-
 <h1>
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="" width="34" />
   Hi, I'm <a href="https://mohamedlaaguili-v2.vercel.app/">Mohamed</a>
